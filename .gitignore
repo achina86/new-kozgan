@@ -1,0 +1,10 @@
+node_modules
+**/node_modules
+*.log
+.env
+.npm
+.next
+dist
+apps/frontend/.next
+apps/backend/dist
+apps/**/*.log

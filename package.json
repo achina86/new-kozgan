@@ -1,0 +1,10 @@
+{
+  "name": "kozgan-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev:frontend": "cd apps/frontend && npm run dev",
+    "dev:backend": "cd apps/backend && npm run start:dev",
+    "lint": "npm run lint --workspace apps/frontend && npm run lint --workspace apps/backend"
+  }
+}

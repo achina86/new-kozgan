@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-slate-950 text-slate-50 min-h-screen;
+}
+
+.content-shell {
+  @apply max-w-6xl mx-auto px-4 py-6 space-y-10;
+}
